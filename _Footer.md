@@ -1,0 +1,1 @@
+[Следующая страница](https://github.com/K3therLOL/Linux-programming/wiki/%D0%9B%D0%B8%D0%BD%D0%BA%D0%BE%D0%B2%D0%BA%D0%B0.-%D0%A1%D0%B8%D0%BC%D0%B2%D0%BE%D0%BB%D1%8B-%D0%BB%D0%B8%D0%BD%D0%BA%D0%BE%D0%B2%D1%89%D0%B8%D0%BA%D0%B0)
