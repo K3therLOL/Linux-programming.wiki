@@ -1,1 +1,0 @@
-[Следующая страница](https://github.com/K3therLOL/Linux-programming/wiki/ELF%E2%80%90%D1%84%D0%B0%D0%B9%D0%BB%D1%8B)
