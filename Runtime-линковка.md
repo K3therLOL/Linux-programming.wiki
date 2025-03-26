@@ -52,7 +52,7 @@ int dlclose(void *handle);
 
 Пример использования линковки во время выполнения программы можно посмотреть [здесь](https://github.com/K3therLOL/Linux-programming/blob/main/1-chapter-library/dynamic/runtime/solution.c).
 
-Если посмотреть зависимости файла `solution` от динамических библиотек, видно, что использованной в `runtime` библиотеки `solution.so` там нет:
+Если посмотреть зависимости файла `solution` от динамических библиотек, видно, что использованной в `runtime` библиотеки `libsolution.so` там нет:
 ```bash
 ldd solution
 #	linux-vdso.so.1 =>  (0x00007ffd5e35b000)
